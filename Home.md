@@ -15,5 +15,6 @@ Use of blender enables to account for such factors as lighting, reflective prope
 At the moment the project uses blender python API (bpy) and packages it into high level functions that set up the scene. Additionally, a *.blend file is saved so that the scene can be fine-tuned using blender's GUI.
 
 A similar idea was described by Rohe and Jones and the details can be found in:
+
 Rohe, D. P. and E. M. C. Jones (2021). "Generation of Synthetic Digital Image Correlation Images Using the Open-Source Blender Software." Experimental Techniques 46(4): 615-631.
 	

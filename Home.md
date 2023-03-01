@@ -4,8 +4,12 @@ This project aims at enabling realistic rendering of experimental setups for dig
 
 A simple example is shown below, a speckled specimen is observed with two cameras: a perpendicular one, and a cross camera at 15 degrees.
 
-![render_0_0](https://user-images.githubusercontent.com/7137488/222268269-047fc024-924c-467e-bc16-59e83b94bc39.jpg)
-![render_0_1](https://user-images.githubusercontent.com/7137488/222268310-95cb153c-a5d8-4c4e-8648-f05274cbbe25.jpg)
+<img src="https://user-images.githubusercontent.com/7137488/222268269-047fc024-924c-467e-bc16-59e83b94bc39.jpg" width="600"/>
+<img src="https://user-images.githubusercontent.com/7137488/222268310-95cb153c-a5d8-4c4e-8648-f05274cbbe25.jpg" width="600"/>
 
 The rendered images can be there used with DIC to simulate real experiments and methodically design image-based tests:
-![render_5_0 tiff 3dat](https://user-images.githubusercontent.com/7137488/222268507-78c53a05-1716-4979-82fc-61c67016203f.png)
+<img src="https://user-images.githubusercontent.com/7137488/222268507-78c53a05-1716-4979-82fc-61c67016203f.png" width="600"/>
+
+Use of blender enables to account for such factors as lighting, reflective properties of specimen, depth of field and distortion of lenses or uncertainties in cameras position (imperfect stereo calibration)
+
+At the moment the project uses blender python API (bpy) and packages it into high level functions that set up the scene. Additionally, a *.blend file is saved so that the scene can be fine-tuned using blender's GUI.

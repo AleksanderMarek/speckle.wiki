@@ -10,6 +10,6 @@ A simple example is shown below, a speckled specimen is observed with two camera
 The rendered images can be there used with DIC to simulate real experiments and methodically design image-based tests:
 <img src="https://user-images.githubusercontent.com/7137488/222268507-78c53a05-1716-4979-82fc-61c67016203f.png" width="600"/>
 
-Use of blender enables to account for such factors as lighting, reflective properties of specimen, depth of field and distortion of lenses or uncertainties in cameras position (imperfect stereo calibration)
+Use of blender enables to account for such factors as lighting, reflective properties of specimen, limitation in optical access (e.g. due to enclosures), depth of field and distortion of lenses or uncertainties in cameras position (imperfect stereo calibration).
 
 At the moment the project uses blender python API (bpy) and packages it into high level functions that set up the scene. Additionally, a *.blend file is saved so that the scene can be fine-tuned using blender's GUI.

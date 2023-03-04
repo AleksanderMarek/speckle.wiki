@@ -9,7 +9,7 @@ Please note that the app might require new-ish version of Matlab (2018+) and pos
 
 ## Installation
 
-1. Download the file `Optimised_speckle_generator.mlappinstall` from the repo
+1. Download the file [`Optimised_speckle_generator.mlappinstall`](https://github.com/AleksanderMarek/speckle/raw/main/Optimised_speckle_generator.mlappinstall) from the repo
 2. Double click the file and install the app
 3. Access the file through Matlab -> Apps tab
 

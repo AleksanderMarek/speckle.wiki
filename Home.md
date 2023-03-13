@@ -12,6 +12,7 @@ Below a view from each camera is presented:
 
 The rendered images can be there used with DIC to simulate real experiments and methodically design image-based tests:
 <img src="https://user-images.githubusercontent.com/7137488/222268507-78c53a05-1716-4979-82fc-61c67016203f.png" width="600"/>
+
 The images can be analysed in either two independent stereo configuration or multi-camera setup where data from each stereo pair is placed in world coordinate frame to give data-rich representation of the experiment
 
 Use of blender enables to account for such factors as lighting, reflective properties of specimen, limitation in optical access (e.g. due to enclosures), depth of field and distortion of lenses or uncertainties in cameras position (imperfect stereo calibration).

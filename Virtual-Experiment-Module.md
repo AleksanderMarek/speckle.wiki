@@ -26,7 +26,7 @@ Note: At the moment the input to image deformation in VirtExp is consistent with
     * Control optics, including depth of field
     * Control lens distortions using both radial and tangential components
     * Dedicated methods to align the cameras in 3D space
-* Produce stereo calibration file when two cameras are used
+* Produce stereo calibration file between a pair of cameras (works for MatchID's Multi-cam system as well)
 
 # Demonstrators
 At the moment, two example files are provided:
@@ -34,7 +34,7 @@ At the moment, two example files are provided:
 2. `example_FEDef.py` in which the same camera configuration is looking at a deforming specimen, whose data is included in the repo. The specimen geometry is based on [2] and produces an interesting deformation field for characterisation of anisotropic metal plasticity models. The demo consist of 5 loading steps, where a tensile force is applied to the top and the bottom grips. The FE Model outputs maximal longitudinal strain of 19% - is this virtual camera good enough to measure this strain around the central cut-out?
 
 # Using code
-For details on the workflow and particular methods please visit the corresponding pages
+For details on the workflow and particular methods please visit the corresponding pages (To be added later)
 
 # References
 

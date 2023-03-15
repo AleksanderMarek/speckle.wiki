@@ -37,8 +37,16 @@ At the moment, two example files are provided:
 1. `example_default_scene.py` in which two cameras (perpendicular and a cross camera at 15 degrees) are set in front of a rectangular plate, to demonstrate a basic scene
 2. `example_FEDef.py` in which the same camera configuration is looking at a deforming specimen, whose data is included in the repo. The specimen geometry is based on [2] and produces an interesting deformation field for characterisation of anisotropic metal plasticity models. The demo consist of 5 loading steps, where a tensile force is applied to the top and the bottom grips. The FE Model outputs maximal longitudinal strain of 19% - is this virtual camera good enough to measure this strain around the central cut-out?
 
-# Using code
+# Using the code
 For details on the workflow and particular methods please visit the corresponding pages (To be added later)
+
+## Installation
+
+* Clone the repo
+* Using bash/windows cmd go to the root folder of the project
+* Install dependencies using `pip install -r requirements.txt`
+* Run one of the examples, e.g. `python example_default_scene.py`
+** A folder called _default_scene_ will be generated containing the rendered images and the blender model that can by inspected in a GUI
 
 # References
 

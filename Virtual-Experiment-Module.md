@@ -47,7 +47,7 @@ For details on the workflow and particular methods please visit the correspondin
 * Install dependencies using `pip install -r requirements.txt`
 * `cd examples`
 * Run one of the examples, e.g. `python example_default_scene.py`
-    * A folder called _default_scene_ will be generated containing the rendered images and the blender model that can by inspected in a GUI
+    * A folder called _default_scene_ will be generated containing the rendered images and the blender model that can be inspected in a GUI
 
 # References
 

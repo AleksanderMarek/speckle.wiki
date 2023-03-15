@@ -45,7 +45,7 @@ For details on the workflow and particular methods please visit the correspondin
 * Clone the repo
 * Using bash/windows cmd go to the root folder of the project
 * Install dependencies using `pip install -r requirements.txt`
-* Go to /examples folder
+* `cd examples`
 * Run one of the examples, e.g. `python example_default_scene.py`
     * A folder called _default_scene_ will be generated containing the rendered images and the blender model that can by inspected in a GUI
 

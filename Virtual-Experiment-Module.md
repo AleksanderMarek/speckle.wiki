@@ -28,6 +28,10 @@ Note: At the moment the input to image deformation in VirtExp is consistent with
     * Dedicated methods to align the cameras in 3D space
 * Produce stereo calibration file between a pair of cameras (works for MatchID's Multi-cam system as well)
 
+## Currently working but still under testing:
+* Adding .stl objects
+* Adding 3D geometries instead of flat meshes
+
 # Demonstrators
 At the moment, two example files are provided:
 1. `example_default_scene.py` in which two cameras (perpendicular and a cross camera at 15 degrees) are set in front of a rectangular plate, to demonstrate a basic scene

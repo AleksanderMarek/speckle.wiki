@@ -47,8 +47,8 @@ For details on the workflow and particular methods please visit the correspondin
 * Optionally: create a conda environment
 * Install dependencies using `pip install -r requirements.txt`
     * NOTE: Currently Python 3.10.x is required for the bpy API
-* `cd examples`
-* Run one of the examples, e.g. `python example_default_scene.py`
+* Install `speckle` by running `pip install .` in the root folder
+* Run one of the examples, e.g. `python examples/example_default_scene.py`
     * A folder called _default_scene_ will be generated containing the rendered images and the blender model that can be inspected in a GUI
 
 # References
